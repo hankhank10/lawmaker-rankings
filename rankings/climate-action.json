@@ -1,0 +1,82 @@
+{
+  "format": "lawmaker-league-table/1",
+  "id": "climate-action",
+  "title": "Climate Action",
+  "description": "How much each country is doing to limit climate change and adapt to it, judged by what it spends and by what its law requires. Public spending on environment and climate, and on public transport and rail, is measured as a share of GDP so that small economies compete fairly with large ones. Laws on carbon pricing, energy, fossil fuel extraction, vehicle emissions and land conservation then raise or lower the result, so a score can exceed 100.",
+  "category": "Environment",
+  "author": "Civic Renewal Alliance",
+  "rationale": "Money and law both matter, so both count. Environment and climate spending carries 70 points and public transport and rail 30, each as a share of GDP so that effort counts rather than size. Places are used rather than raw amounts. Laws then adjust the score: renewable mandates, carbon pricing and fossil fuel extraction weigh most, then vehicle emissions and land conservation. Doing nothing, or expanding extraction, costs points. Nuclear build-out is not scored separately: most countries have it, and the energy mandate already covers nuclear-only systems. Limits: energy infrastructure spending is left out because it does not say what kind of energy it builds, and no figure measures actual emissions.",
+  "ranking": {
+    "type": "score",
+    "parts": [
+      {
+        "figures": [
+          "spending.environment_climate"
+        ],
+        "per": "gdp",
+        "order": "highest",
+        "weight": 70
+      },
+      {
+        "figures": [
+          "spending.public_transport"
+        ],
+        "per": "gdp",
+        "order": "highest",
+        "weight": 30
+      }
+    ],
+    "laws": [
+      {
+        "law": "carbon_pricing",
+        "modifiers": {
+          "no_carbon_price": -15,
+          "economy_wide_moderate": 10,
+          "high_price_border_adjustment": 20,
+          "high_price_citizen_dividend": 20,
+          "low_price_heavy_industry": -5
+        }
+      },
+      {
+        "law": "renewable_energy",
+        "modifiers": {
+          "ban_all_energy_regulation": -15,
+          "fossil_fuel_focus": -20,
+          "balanced_energy_mix": 0,
+          "renewables_only": 15,
+          "mandatory_nuclear": 10,
+          "ban_all_energy_production": 0
+        }
+      },
+      {
+        "law": "fossil_fuel_extraction",
+        "modifiers": {
+          "maximise_extraction": -15,
+          "licensed_extraction": -5,
+          "wind_down": 10,
+          "ban_new_extraction": 15,
+          "immediate_ban": 20
+        }
+      },
+      {
+        "law": "vehicle_emissions",
+        "modifiers": {
+          "no_emissions_standards": -10,
+          "moderate_standards": 0,
+          "strict_standards": 8,
+          "ban_combustion_engines": 12,
+          "ban_private_vehicles": 12
+        }
+      },
+      {
+        "law": "conservation_policy",
+        "modifiers": {
+          "large_scale_rewilding": 10,
+          "expand_protected_areas": 5,
+          "balanced_landuse": 0,
+          "development_priority": -10
+        }
+      }
+    ]
+  }
+}
