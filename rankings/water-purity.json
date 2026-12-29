@@ -1,0 +1,90 @@
+{
+  "format": "lawmaker-league-table/1",
+  "id": "water-purity",
+  "title": "Water Purity",
+  "description": "Water purity refers to the degree to which water is free from contaminants, both physical, chemical, and biological. And whether it is suitable for a specific intended use, such as drinking, industrial processes, or laboratory work. Conservation efforts and advanced Seaport and Flood Defense measures can increase water purity, while polluting forms of power such as nuclear and fossil fuels can lower water purity.",
+  "category": "Environment",
+  "author": "Guelph Faction",
+  "rationale": "The idea here was to give an in-game reasoning for Port and Flood Defence spending, and to discourage countries from using nuclear power and from laws that harm water supplies.",
+  "ranking": {
+    "type": "score",
+    "parts": [
+      {
+        "figures": [
+          "infrastructure.ports_airports"
+        ],
+        "per": "gdp",
+        "order": "highest",
+        "weight": 31
+      },
+      {
+        "figures": [
+          "spending.environment_climate"
+        ],
+        "per": "gdp",
+        "order": "highest",
+        "weight": 62
+      },
+      {
+        "figures": [
+          "infrastructure.flood"
+        ],
+        "per": "gdp",
+        "order": "highest",
+        "weight": 31
+      }
+    ],
+    "laws": [
+      {
+        "law": "pollution_control",
+        "modifiers": {
+          "industry_self_regulation": -10,
+          "basic_limits": 0,
+          "strict_limits_inspected": 5,
+          "criminal_liability_for_executives": 10,
+          "zero_discharge": 20
+        }
+      },
+      {
+        "law": "water_supply",
+        "modifiers": {
+          "private_water_market": 0,
+          "regulated_private_utilities": 0,
+          "municipal_utilities": 5,
+          "public_water_company": 5,
+          "fully_public_water": 5
+        }
+      },
+      {
+        "law": "water_usage",
+        "modifiers": {
+          "unrestricted_abstraction": -10,
+          "licensed_large_users": 0,
+          "metering_and_conservation": 5,
+          "priority_allocation": 10,
+          "state_water_allocation": 10
+        }
+      },
+      {
+        "law": "nuclear_power",
+        "modifiers": {
+          "nuclear_expansion": -10,
+          "maintain_nuclear": -5,
+          "phase_out_nuclear": 0,
+          "immediate_shutdown": 5
+        }
+      },
+      {
+        "law": "renewable_energy",
+        "modifiers": {
+          "ban_all_energy_regulation": -5,
+          "fossil_fuel_focus": -10,
+          "balanced_energy_mix": 0,
+          "renewables_only": 5,
+          "mandatory_nuclear": -10,
+          "ban_all_energy_production": 10
+        }
+      }
+    ]
+  }
+}
