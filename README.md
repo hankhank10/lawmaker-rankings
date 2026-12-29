@@ -20,6 +20,7 @@ You don't need a GitHub account, and you don't need to write any code.
    using the real countries in the game.
 3. **Share it.** Choose **Share draft**, log in to Lawmaker and explain why you ranked countries the way you
    did. Your draft appears here, and in the designer for everyone else, within a few minutes.
+4. **Pass it on.** Use **Copy link** to send people straight to your draft in the designer.
 
 Disagree with somebody's weights? Open their draft, change it and share your own version. Theirs stays as it is.
 
