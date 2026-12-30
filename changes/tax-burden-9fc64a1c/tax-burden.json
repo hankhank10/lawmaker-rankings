@@ -1,0 +1,17 @@
+{
+  "format": "lawmaker-league-table/1",
+  "id": "tax-burden",
+  "title": "Tax Burden",
+  "description": "The share of national income that each state collects in taxation every year. Tax revenue as a proportion of GDP reflects the size of the state's claim on its economy, and how much of what citizens and businesses earn is passed to the public purse.",
+  "category": "Economy",
+  "author": "Youth League Of Northsea",
+  "rationale": "Nothing was changed except that it is now ranked from the lowest to the highest rather than from the highest to the lowest.",
+  "ranking": {
+    "type": "figure",
+    "figures": [
+      "tax.total"
+    ],
+    "per": "gdp",
+    "order": "lowest"
+  }
+}
