@@ -1,0 +1,80 @@
+{
+  "format": "lawmaker-league-table/1",
+  "id": "military-strength",
+  "title": "Military Strength",
+  "description": "The strength of a country's military, measured by a number of factors. These factors include overall military spending, military readiness infrastructure, and the ability of a country's economy to survive the struggles a war would bring. Certain laws can also affect a country's military strength by changing the number of nuclear weapons, autonomous weapons, and soldiers that a country has at hand.",
+  "category": "Military",
+  "author": "Guelph Faction",
+  "rationale": "There needs to be a ranking that measures the theoretical military strength and war power of each nation rather than simply its military spending. \n\nThus, the reasons for most metrics included should be fairly evident, but GDP was also included, as economic collapse is a major factor in many historic war losses.",
+  "ranking": {
+    "type": "score",
+    "parts": [
+      {
+        "figures": [
+          "spending.defence"
+        ],
+        "per": null,
+        "order": "highest",
+        "weight": 66
+      },
+      {
+        "figures": [
+          "infrastructure.military"
+        ],
+        "per": null,
+        "order": "highest",
+        "weight": 82
+      },
+      {
+        "figures": [
+          "gdp"
+        ],
+        "per": null,
+        "order": "highest",
+        "weight": 17
+      }
+    ],
+    "laws": [
+      {
+        "law": "military_service",
+        "modifiers": {
+          "pacifist_disarmament": -75,
+          "volunteer_professional_army": 0,
+          "national_service_short_term_for_young_people": 5,
+          "extensive_conscription_long_term_for_young_people": 10,
+          "total_war_footing": 15
+        }
+      },
+      {
+        "law": "nuclear_weapons",
+        "modifiers": {
+          "expand_arsenal": 10,
+          "maintain_deterrent": 0,
+          "no_first_use": 0,
+          "unilateral_disarmament": -5
+        }
+      },
+      {
+        "law": "autonomous_weapons",
+        "modifiers": {
+          "full_autonomy": 5,
+          "human_in_the_loop": 0,
+          "defensive_only": 0,
+          "ban_autonomous_weapons": -5
+        }
+      },
+      {
+        "law": "women_in_military",
+        "modifiers": {
+          "women_barred": -10,
+          "non_combat_only": -5,
+          "no_high_rank": 0,
+          "exempt_from_conscription": -5,
+          "equal_participation": 0,
+          "mandatory_quota": 5,
+          "women_only": -15
+        }
+      }
+    ]
+  }
+}
