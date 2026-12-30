@@ -1,0 +1,172 @@
+{
+  "format": "lawmaker-league-table/1",
+  "id": "anti-corruption-index",
+  "title": "Anti-Corruption Index",
+  "description": "Measures how effectively a country prevents bribery, embezzlement, and the abuse of public power. Higher scores reflect independent anti-corruption enforcement, open government records, clean public contracting, transparent political financing, and strong legal protections for whistleblowers and journalists.",
+  "category": "Governance",
+  "author": "Progressive Alliance Of Götaland",
+  "rationale": "No baseline figures are used so small, well-governed nations aren't penalized for smaller GDP or budgets. Every country starts at 100 and drops by up to 100% across three tiers: Core laws (60%) directly stop graft, Oversight laws (22%) expose misconduct, and Structural laws (18%) curb cronyism.",
+  "ranking": {
+    "type": "score",
+    "parts": [],
+    "laws": [
+      {
+        "law": "anti_corruption_body",
+        "modifiers": {
+          "unexplained_wealth_tribunal": 0,
+          "ordinary_police_handle_it": -18,
+          "minister_controlled_commission": -13,
+          "independent_commission": -6,
+          "independent_with_prosecutors": -1
+        }
+      },
+      {
+        "law": "freedom_of_information",
+        "modifiers": {
+          "publish_everything": 0,
+          "ministers_decide": -10,
+          "open_by_default": -1,
+          "secret_by_default": -14,
+          "foi_with_exemptions": -4
+        }
+      },
+      {
+        "law": "lobbying_transparency",
+        "modifiers": {
+          "ban_corporate_donations": 0,
+          "unrestricted": -11,
+          "strict_caps_and_registers": -2,
+          "disclosure_only": -6
+        }
+      },
+      {
+        "law": "public_procurement",
+        "modifiers": {
+          "mandatory_social_criteria": 0,
+          "domestic_preference": -10,
+          "social_value_weighting": -5,
+          "lowest_bid_only": -3,
+          "competitive_tendering": -1
+        }
+      },
+      {
+        "law": "whistleblower_protection",
+        "modifiers": {
+          "public_interest_override": 0,
+          "strong_legal_protection": -1,
+          "criminalised_disclosure": -7,
+          "no_protection": -5,
+          "employment_protection": -2
+        }
+      },
+      {
+        "law": "police_oversight",
+        "modifiers": {
+          "personal_liability_no_immunity": 0,
+          "independent_misconduct_body": -2,
+          "civilian_oversight_board": -1,
+          "police_investigate_themselves": -7,
+          "internal_with_ombudsman_appeal": -4
+        }
+      },
+      {
+        "law": "body_cameras",
+        "modifiers": {
+          "citizen_footage_requests": 0,
+          "livestreamed_patrols": 0,
+          "required_for_arrests_and_stops": -2,
+          "continuous_frontline_recording": -1,
+          "filming_police_criminalised": -4,
+          "optional_recording": -3
+        }
+      },
+      {
+        "law": "press_regulation",
+        "modifiers": {
+          "voluntary_self_regulation": 0,
+          "no_regulation": 0,
+          "recognised_self_regulation": -2,
+          "statutory_regulator": -4
+        }
+      },
+      {
+        "law": "media_censorship",
+        "modifiers": {
+          "free_press": 0,
+          "regulated_media": -1,
+          "total_information_control": -4,
+          "strict_censorship": -3
+        }
+      },
+      {
+        "law": "internet_freedom",
+        "modifiers": {
+          "light_touch_internet": 0,
+          "unregulated_internet": 0,
+          "moderate_regulation_internet": -1,
+          "state_intranet": -3,
+          "heavy_censorship_internet": -2
+        }
+      },
+      {
+        "law": "banking_regulation",
+        "modifiers": {
+          "tight_controls": 0,
+          "strong_oversight": 0,
+          "light_touch": -2,
+          "deregulated_finance": -4
+        }
+      },
+      {
+        "law": "antitrust_policy",
+        "modifiers": {
+          "aggressive_breakup": 0,
+          "active_enforcement": 0,
+          "merger_friendly": -1,
+          "laissez_faire": -3
+        }
+      },
+      {
+        "law": "nationalisation",
+        "modifiers": {
+          "regulated_private": 0,
+          "partial_public_ownership": -1,
+          "privatise_and_deregulate": -2,
+          "full_privatisation": -1,
+          "full_nationalisation": -3
+        }
+      },
+      {
+        "law": "foreign_investment",
+        "modifiers": {
+          "notify_only": 0,
+          "security_screening": 0,
+          "open_door": -1,
+          "ban_foreign_investment": -3,
+          "domestic_majority": -2,
+          "strategic_veto": -1
+        }
+      },
+      {
+        "law": "right_to_protest",
+        "modifiers": {
+          "unrestricted_assembly": 0,
+          "notice_based": 0,
+          "protest_effectively_banned": -2,
+          "heavily_restricted": -1.5,
+          "regulated_protest": -0.5
+        }
+      },
+      {
+        "law": "police_powers",
+        "modifiers": {
+          "focus_on_highest_impact_crimes": 0,
+          "community_policing": 0,
+          "martial_law": -3,
+          "abolish_police": -2,
+          "zero_tolerance": -1
+        }
+      }
+    ]
+  }
+}
