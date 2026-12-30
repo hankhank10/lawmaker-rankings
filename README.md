@@ -19,16 +19,24 @@ You don't need a GitHub account, and you don't need to write any code.
    matters. Then decide which laws should raise or lower a country's score. The ranking updates as you go,
    using the real countries in the game.
 3. **Share it.** Choose **Share draft**, log in to Lawmaker and explain why you ranked countries the way you
-   did. Your draft appears here, and in the designer for everyone else, within a few minutes.
+   did. The game opens a pull request for it here, and it appears in the designer for everyone else within a
+   minute or so.
 4. **Pass it on.** Use **Copy link** to send people straight to your draft in the designer.
 
 Disagree with somebody's weights? Open their draft, change it and share your own version. Theirs stays as it is.
 
+## Discuss a draft
+
+Every draft is an open pull request in this repository, and the designer shows its comments when you open it.
+To join in you need a GitHub account: comment on the pull request. Nothing you write in the designer is posted
+here for you.
+
 ## Good to know
 
-- **Drafts are public.** Yours is credited to your party, and your player number appears in this repository's
-  history. Your email address never does.
+- **Drafts are public.** Yours is credited to your party. The pull request says it was opened automatically by
+  the game on your behalf. Your email address never appears, and since drafts became pull requests your player number does not either.
 - **You can't edit or remove a draft once it's shared**, so check it first. You can always share a new version.
+  Lawmaker can close a pull request with a reason.
 - **Everything you write is moderated**, including the title, description and rationale.
 - **Sharing a draft doesn't put it in the game.** Lawmaker chooses which ones are added.
 
@@ -41,11 +49,13 @@ Disagree with somebody's weights? Open their draft, change it and share your own
 
 ## What's in here
 
-| Folder | Contents |
-| --- | --- |
-| `rankings/` | New rankings, one file each |
-| `changes/` | Suggested changes to rankings already in the game |
+Drafts live on branches, not on `main`, so `main` has no ranking files in it. Each open pull request is one draft:
 
-A folder appears once the first draft of its kind is shared. Each draft is a small JSON file holding its title,
+| Branch | Contents |
+| --- | --- |
+| `rankings/<name>` | A new ranking, in `rankings/<name>.json` |
+| `changes/<name>-<code>` | A suggested change to a ranking already in the game |
+
+Each draft is a small JSON file holding its title,
 description, category, author and rationale, and the figures and laws behind the ranking. To see one in action,
 open it in the designer with **Load a draft**, or download the file and use **Load from file**.
