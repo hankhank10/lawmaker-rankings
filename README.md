@@ -34,7 +34,7 @@ here for you.
 ## Good to know
 
 - **Drafts are public.** Yours is credited to your party. The pull request says it was opened automatically by
-  the game on your behalf. Your player number and email address never appear.
+  the game on your behalf. Your email address never appears, and since drafts became pull requests your player number does not either.
 - **You can't edit or remove a draft once it's shared**, so check it first. You can always share a new version.
   Lawmaker can close a pull request with a reason.
 - **Everything you write is moderated**, including the title, description and rationale.
