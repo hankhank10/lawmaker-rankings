@@ -1,0 +1,88 @@
+{
+  "format": "lawmaker-league-table/1",
+  "id": "human-development-index-hdi",
+  "title": "Human Development Index (HDI)",
+  "description": "An HDI-inspired index of living standards and access to services. It combines GDP per person (40%), educational facilities per person (30%), and healthcare facilities per person (30%). Laws on healthcare access, compulsory schooling, child labour, disability support, and minimum wages make modest adjustments.",
+  "category": "Economy",
+  "author": "The Northsea Rally",
+  "rationale": "This index gives GDP per person 40% of the score and gives educational and healthcare facilities per person 30% each. This balances economic living standards with the capacity to provide essential services. Small adjustments for healthcare access, schooling, child labour, disability support, and wage protections reflect who can benefit from those resources.",
+  "ranking": {
+    "type": "score",
+    "parts": [
+      {
+        "figures": [
+          "gdp"
+        ],
+        "per": "population",
+        "order": "highest",
+        "weight": 40
+      },
+      {
+        "figures": [
+          "infrastructure.education"
+        ],
+        "per": "population",
+        "order": "highest",
+        "weight": 30
+      },
+      {
+        "figures": [
+          "infrastructure.health"
+        ],
+        "per": "population",
+        "order": "highest",
+        "weight": 30
+      }
+    ],
+    "laws": [
+      {
+        "law": "healthcare_system",
+        "modifiers": {
+          "fully_public_free": 4,
+          "public_with_private_option": 4,
+          "social_insurance": 4,
+          "private_insurance": -3,
+          "fully_marketised": -5
+        }
+      },
+      {
+        "law": "school_leaving_age",
+        "modifiers": {
+          "compulsory_to_18": 4,
+          "compulsory_to_16": 0,
+          "leave_at_14_for_work": -6
+        }
+      },
+      {
+        "law": "disability_support",
+        "modifiers": {
+          "no_state_support": -4,
+          "institutional_care_only": -2,
+          "means_tested_benefits": 0,
+          "independent_living": 2,
+          "comprehensive_system": 2
+        }
+      },
+      {
+        "law": "child_labor",
+        "modifiers": {
+          "no_age_restrictions": -4,
+          "children_work_from_10": -2,
+          "light_work_from_14": 0,
+          "work_from_16": 2,
+          "work_from_18_only": 2,
+          "no_work_until_21": 1
+        }
+      },
+      {
+        "law": "minimum_wage_policy",
+        "modifiers": {
+          "no_minimum_wage": -2,
+          "moderate_minimum_wage": 1,
+          "high_minimum_wage": 2,
+          "maximum_wage_cap": 0
+        }
+      }
+    ]
+  }
+}
