@@ -1,0 +1,18 @@
+{
+  "format": "lawmaker-league-table/1",
+  "id": "tax-burden",
+  "title": "Tax Burden",
+  "description": "The share of national income that each state collects in taxation every year. Tax revenue as a proportion of GDP reflects the size of the state's claim on its economy, and how much of what citizens and businesses earn is passed to the public purse.",
+  "category": "Economy",
+  "author": "The Northsea Rally",
+  "rationale": "This makes first place mean the lowest tax burden and makes economies of different sizes easier to compare.",
+  "ranking": {
+    "type": "figure",
+    "figures": [
+      "tax.total",
+      "spending.total"
+    ],
+    "per": "gdp",
+    "order": "lowest"
+  }
+}
