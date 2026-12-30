@@ -1,0 +1,47 @@
+{
+  "format": "lawmaker-league-table/1",
+  "id": "priority-index-for-international-debt-relief-fund",
+  "title": "Priority index for International Debt Relief Fund",
+  "description": "This index helps members of the International Debt Relief Fund choose a common beneficiary. Priority rises with debt relative to GDP (80%), a smaller debt balance in dollars (10%), lower GDP per person (5%), and lower tax revenue per person (5%). For each new treaty, donors start with the highest-ranked eligible debtor and check whether their combined aid would put its debt on a declining path.",
+  "category": "Economy",
+  "author": "The Northsea Rally",
+  "rationale": "The International Debt Relief Fund (IDRF) would help donors pool foreign aid instead of spreading it too thin. The index puts debt burden first, then considers the cost of relief and the country’s capacity to fund its own recovery. Donors would start with the top eligible debtor and use a joint treaty to send monthly aid if their combined contributions can put its debt on a declining path.",
+  "ranking": {
+    "type": "score",
+    "parts": [
+      {
+        "figures": [
+          "reserve"
+        ],
+        "per": "gdp",
+        "order": "lowest",
+        "weight": 80
+      },
+      {
+        "figures": [
+          "reserve"
+        ],
+        "per": null,
+        "order": "highest",
+        "weight": 10
+      },
+      {
+        "figures": [
+          "gdp"
+        ],
+        "per": "population",
+        "order": "lowest",
+        "weight": 5
+      },
+      {
+        "figures": [
+          "tax.total"
+        ],
+        "per": "population",
+        "order": "lowest",
+        "weight": 5
+      }
+    ],
+    "laws": []
+  }
+}
