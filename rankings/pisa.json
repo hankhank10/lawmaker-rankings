@@ -1,0 +1,143 @@
+{
+  "format": "lawmaker-league-table/1",
+  "id": "pisa",
+  "title": "PISA",
+  "description": "A PISA-inspired index of learning conditions. The score combines education spending per person (50%), the value of educational facilities per person (30%), and education spending as a share of GDP (20%). Policies on schooling, child welfare, and student health adjust the score.",
+  "category": "Education",
+  "author": "The Northsea Rally",
+  "rationale": "This ranking compares the conditions in which students learn. Spending per person reflects available resources, the value of educational facilities reflects long-term investment, and spending as a share of GDP reflects national effort. Policies on schooling, child welfare, and student health adjust the result. The index is inspired by PISA and uses the data available in Lawmaker.",
+  "ranking": {
+    "type": "score",
+    "parts": [
+      {
+        "figures": [
+          "spending.education"
+        ],
+        "per": "population",
+        "order": "highest",
+        "weight": 50
+      },
+      {
+        "figures": [
+          "spending.education"
+        ],
+        "per": "gdp",
+        "order": "highest",
+        "weight": 20
+      },
+      {
+        "figures": [
+          "infrastructure.education"
+        ],
+        "per": "population",
+        "order": "highest",
+        "weight": 30
+      }
+    ],
+    "laws": [
+      {
+        "law": "school_leaving_age",
+        "modifiers": {
+          "compulsory_to_18": 20,
+          "compulsory_to_16": 0,
+          "leave_at_14_for_work": -20
+        }
+      },
+      {
+        "law": "childcare_policy",
+        "modifiers": {
+          "universal_free_childcare": 5,
+          "subsidised_childcare": 3,
+          "market_provision": 1,
+          "family_care_model": 0,
+          "outside_childcare_prohibited": -5
+        }
+      },
+      {
+        "law": "child_labor",
+        "modifiers": {
+          "no_age_restrictions": -6,
+          "children_work_from_10": -3,
+          "light_work_from_14": -1,
+          "work_from_16": 2,
+          "work_from_18_only": -2,
+          "no_work_until_21": -3
+        }
+      },
+      {
+        "law": "online_safety",
+        "modifiers": {
+          "strict_platform_duties": -4,
+          "child_safety_focus": 1,
+          "light_touch": -0.25,
+          "free_speech_priority": -1
+        }
+      },
+      {
+        "law": "drug_treatment",
+        "modifiers": {
+          "enforcement_only": -3,
+          "abstinence_programmes": -1,
+          "treatment_on_demand": 1,
+          "harm_reduction": -1,
+          "compulsory_detention_treatment": -4
+        }
+      },
+      {
+        "law": "mental_health_services",
+        "modifiers": {
+          "universal_entitlement": 2,
+          "expanded_access": 1,
+          "crisis_only": -0.5,
+          "coercive_institutionalisation": -4
+        }
+      },
+      {
+        "law": "public_health_nutrition",
+        "modifiers": {
+          "strict_intervention": 0,
+          "moderate_measures": 1,
+          "information_only": -1,
+          "no_intervention": -2
+        }
+      },
+      {
+        "law": "mobile_phones_in_schools",
+        "modifiers": {
+          "full_ban": 4,
+          "restricted_use": 1,
+          "teacher_discretion": -1,
+          "unrestricted": -4
+        }
+      },
+      {
+        "law": "homeschooling_policy",
+        "modifiers": {
+          "homeschooling_banned": 0,
+          "regulated_homeschooling": 2,
+          "unregulated_homeschooling": -3,
+          "no_compulsory_education": -8
+        }
+      },
+      {
+        "law": "school_selection",
+        "modifiers": {
+          "fully_selective": 4,
+          "partial_selection": 2,
+          "comprehensive": -2,
+          "comprehensive_with_mixed_ability": -4
+        }
+      },
+      {
+        "law": "vocational_education",
+        "modifiers": {
+          "academic_route_only": -2,
+          "employer_apprenticeships": 0,
+          "technical_colleges": 1,
+          "dual_system": 2,
+          "universal_vocational_access": 2
+        }
+      }
+    ]
+  }
+}
