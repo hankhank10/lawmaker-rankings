@@ -1,0 +1,80 @@
+{
+  "format": "lawmaker-league-table/1",
+  "id": "human-development",
+  "title": "Human Development",
+  "description": "This index measures average achievement in three dimensions of human development: health, knowledge and living standards. Each dimension counts for one third. Health and knowledge combine facilities built up over the years with yearly spending per person; living standards use GDP per person. Six laws lower the score where access to care, schooling or a decent income is unequal. Facilities and spending stand in for life expectancy and years of schooling, which are not recorded.",
+  "category": "Economy",
+  "author": "A Liberal Energy",
+  "rationale": "A rich country is not always a developed one: people also need to be healthy and educated. Health, education and living standards count for one third each, because none can replace the others. \n\nHealth and education add the value of hospitals and schools built up over the years to this year's spending: a country needs both the buildings and the money to run them.\nLiving standards use GDP per person. \n\nEverything is per person, so small and large countries compare fairly. \nFour laws then lower the score when people can be shut out: up to 7.5% if healthcare is fully private, 5.5% if only emergency care is covered, 7.5% if children can leave school at 14, 7.5% if universities are banned. Open access costs nothing. \n\nExample: Rheinland has the 2nd highest GDP per person but ranks 22nd, because it is only 58th of 68 for health. \nLimits: the game does not record life expectancy or school results, and Kitanua ranks too low because its spending is recorded as 0.",
+  "ranking": {
+    "type": "score",
+    "parts": [
+      {
+        "figures": [
+          "infrastructure.health",
+          "spending.healthcare"
+        ],
+        "per": "population",
+        "order": "highest",
+        "weight": 50
+      },
+      {
+        "figures": [
+          "infrastructure.education",
+          "spending.education"
+        ],
+        "per": "population",
+        "order": "highest",
+        "weight": 50
+      },
+      {
+        "figures": [
+          "gdp"
+        ],
+        "per": "population",
+        "order": "highest",
+        "weight": 50
+      }
+    ],
+    "laws": [
+      {
+        "law": "healthcare_system",
+        "modifiers": {
+          "fully_public_free": 0,
+          "public_with_private_option": 0,
+          "social_insurance": 0,
+          "private_insurance": -3.75,
+          "fully_marketised": -7.5
+        }
+      },
+      {
+        "law": "healthcare_coverage_scope",
+        "modifiers": {
+          "universal_including_dental": 0,
+          "everything_covered": 0,
+          "emergency_and_acute_only": -5.5,
+          "core_medical_only": -3,
+          "subsidised_for_low_income": -1.5
+        }
+      },
+      {
+        "law": "school_leaving_age",
+        "modifiers": {
+          "compulsory_to_18": 0,
+          "compulsory_to_16": -3.75,
+          "leave_at_14_for_work": -7.5
+        }
+      },
+      {
+        "law": "university_tuition",
+        "modifiers": {
+          "free_university_for_all": 0,
+          "mandatory_university": 0,
+          "ban_universities": -7.5,
+          "tuition_fees": -2.5,
+          "vocational_training_focus": -5
+        }
+      }
+    ]
+  }
+}
