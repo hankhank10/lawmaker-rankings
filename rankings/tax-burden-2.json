@@ -1,0 +1,17 @@
+{
+  "format": "lawmaker-league-table/1",
+  "id": "tax-burden-2",
+  "title": "Tax Burden",
+  "description": "The share of national income that each state collects in taxation every year. Tax revenue as a proportion of GDP reflects the size of the state's claim on its economy, and how much of what citizens and businesses earn is passed to the public purse.",
+  "category": "Economy",
+  "author": "National Development",
+  "rationale": "I am proposing this amendment so that we do no longer end up with a country that imposes the heaviest tax burden on its citizens.",
+  "ranking": {
+    "type": "figure",
+    "figures": [
+      "tax.total"
+    ],
+    "per": "gdp",
+    "order": "lowest"
+  }
+}
