@@ -1,0 +1,96 @@
+{
+  "format": "lawmaker-league-table/1",
+  "id": "military-strength-2",
+  "title": "Military Strength",
+  "description": "The military strength of each country, from 0 to 100. Military capability counts for 60%: the equipment, bases and training built up over the years, and yearly defence spending. The economy counts for 30%: mostly GDP, with a small part for GDP per person. Population counts for 10%. Each figure is scored by the country's place in the world. Some laws then lower the score: having no army, giving up nuclear or autonomous weapons, or limiting who can serve.",
+  "category": "Military",
+  "author": "A Liberal Energy",
+  "rationale": "Like the Composite Index of National Capability (Singer et al., 1972), it combines military, economic and demographic resources.\n\nWeights: military factors count most. Over 36 wars, arsenals predict the winner in 80% of cases and military spending in 75%, against 69% for a wealth measure (Souva, 2023). GDP per person is added as a large population also has costs (Beckley, 2018).\n\nLaws, by impact: having no army costs 70%. Giving up nuclear weapons costs 10%, a minimal deterrent only 1% because owning them matters more than their number. Banning autonomous weapons costs 6%, limits on who can serve up in the Armed Forces to 10%. Professional and conscript armies both get 0: studies are divided.",
+  "ranking": {
+    "type": "score",
+    "parts": [
+      {
+        "figures": [
+          "infrastructure.military"
+        ],
+        "per": null,
+        "order": "highest",
+        "weight": 30
+      },
+      {
+        "figures": [
+          "spending.defence"
+        ],
+        "per": null,
+        "order": "highest",
+        "weight": 30
+      },
+      {
+        "figures": [
+          "gdp"
+        ],
+        "per": null,
+        "order": "highest",
+        "weight": 25
+      },
+      {
+        "figures": [
+          "gdp"
+        ],
+        "per": "population",
+        "order": "highest",
+        "weight": 5
+      },
+      {
+        "figures": [
+          "population"
+        ],
+        "per": null,
+        "order": "highest",
+        "weight": 10
+      }
+    ],
+    "laws": [
+      {
+        "law": "military_service",
+        "modifiers": {
+          "total_war_footing": 0,
+          "pacifist_disarmament": -70,
+          "volunteer_professional_army": 0,
+          "national_service_short_term_for_young_people": 0,
+          "extensive_conscription_long_term_for_young_people": 0
+        }
+      },
+      {
+        "law": "nuclear_weapons",
+        "modifiers": {
+          "expand_arsenal": 0,
+          "maintain_deterrent": -1,
+          "no_first_use": -1,
+          "unilateral_disarmament": -10
+        }
+      },
+      {
+        "law": "autonomous_weapons",
+        "modifiers": {
+          "full_autonomy": 0,
+          "human_in_the_loop": -1,
+          "defensive_only": -3,
+          "ban_autonomous_weapons": -6
+        }
+      },
+      {
+        "law": "women_in_military",
+        "modifiers": {
+          "exempt_from_conscription": -1,
+          "equal_participation": 0,
+          "mandatory_quota": 0,
+          "women_barred": -6,
+          "non_combat_only": -3,
+          "no_high_rank": -1,
+          "women_only": -10
+        }
+      }
+    ]
+  }
+}
