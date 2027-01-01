@@ -1,0 +1,520 @@
+{
+  "format": "lawmaker-league-table/1",
+  "id": "research-development",
+  "title": "Research & Development",
+  "description": "Measures a nation's overall capacity for scientific research, technological innovation, and industrial development. It combines investment in education, defence, business support, and technical infrastructure with policy conditions affecting innovation, talent mobility, digital openness, energy capacity, and free scientific inquiry.",
+  "category": "Technology",
+  "author": "Progressive Alliance Of Götaland",
+  "rationale": "Combines 6 weighted figures (education, defence, business support, and tech/energy infrastructure) with 47 law modifiers (capped at -98.5% worst-case). Education, AI, and digital openness carry the most weight, while capital, energy, talent, governance, and lab culture refine the score.",
+  "ranking": {
+    "type": "score",
+    "parts": [
+      {
+        "figures": [
+          "spending.education"
+        ],
+        "per": "gdp",
+        "order": "highest",
+        "weight": 25
+      },
+      {
+        "figures": [
+          "infrastructure.education"
+        ],
+        "per": "population",
+        "order": "highest",
+        "weight": 20
+      },
+      {
+        "figures": [
+          "spending.defence"
+        ],
+        "per": null,
+        "order": "highest",
+        "weight": 20
+      },
+      {
+        "figures": [
+          "spending.business_support"
+        ],
+        "per": "gdp",
+        "order": "highest",
+        "weight": 15
+      },
+      {
+        "figures": [
+          "infrastructure.military"
+        ],
+        "per": null,
+        "order": "highest",
+        "weight": 10
+      },
+      {
+        "figures": [
+          "infrastructure.energy"
+        ],
+        "per": "population",
+        "order": "highest",
+        "weight": 10
+      }
+    ],
+    "laws": [
+      {
+        "law": "ai_development",
+        "modifiers": {
+          "prohibition_moratorium": -5,
+          "strict_licensing": -2,
+          "balanced_oversight": 1.5,
+          "light_touch": 3.5,
+          "unregulated_acceleration": 4.5
+        }
+      },
+      {
+        "law": "automated_surveillance",
+        "modifiers": {
+          "mass_ai_surveillance": -1.5,
+          "broad_use": -0.5,
+          "regulated_targeted": 0.5,
+          "banned": 0
+        }
+      },
+      {
+        "law": "broadband_access",
+        "modifiers": {
+          "rural_subsidies": 0,
+          "free_state_broadband": 0.5,
+          "entirely_private": -3,
+          "universal_service_obligation": 1.5,
+          "state_owned_network": 2
+        }
+      },
+      {
+        "law": "internet_freedom",
+        "modifiers": {
+          "moderate_regulation_internet": 0,
+          "state_intranet": -5,
+          "heavy_censorship_internet": -3,
+          "light_touch_internet": 2.5,
+          "unregulated_internet": 2
+        }
+      },
+      {
+        "law": "data_privacy",
+        "modifiers": {
+          "strict_data_rights": 0.5,
+          "mandatory_data_sharing": -3,
+          "no_data_regulation": -0.5,
+          "basic_data_protection": 1,
+          "ban_data_collection": -2
+        }
+      },
+      {
+        "law": "university_tuition",
+        "modifiers": {
+          "ban_universities": -8,
+          "tuition_fees": -1.5,
+          "vocational_training_focus": -0.5,
+          "free_university_for_all": 4.5,
+          "mandatory_university": 5.5
+        }
+      },
+      {
+        "law": "vocational_education",
+        "modifiers": {
+          "employer_apprenticeships": 0,
+          "academic_route_only": -4,
+          "technical_colleges": 1.5,
+          "dual_system": 2.5,
+          "universal_vocational_access": 3.5
+        }
+      },
+      {
+        "law": "school_leaving_age",
+        "modifiers": {
+          "compulsory_to_16": 0,
+          "compulsory_to_18": 2,
+          "leave_at_14_for_work": -2.5
+        }
+      },
+      {
+        "law": "school_selection",
+        "modifiers": {
+          "partial_selection": 0.5,
+          "comprehensive": 0,
+          "fully_selective": 1,
+          "comprehensive_with_mixed_ability": -1
+        }
+      },
+      {
+        "law": "homeschooling_policy",
+        "modifiers": {
+          "homeschooling_banned": 0.5,
+          "regulated_homeschooling": 0,
+          "unregulated_homeschooling": -1,
+          "no_compulsory_education": -2.5
+        }
+      },
+      {
+        "law": "religious_education",
+        "modifiers": {
+          "anti_religious_education": 0,
+          "optional_religious": 0,
+          "strictly_secular": 1.5,
+          "mandatory_religious": -1.5,
+          "theocratic_curriculum": -3.5
+        }
+      },
+      {
+        "law": "faith_schools",
+        "modifiers": {
+          "no_new_faith_schools": 0,
+          "expand_faith_schools": -1.5,
+          "permit_faith_schools": -0.5,
+          "secular_schools_only": 1
+        }
+      },
+      {
+        "law": "mobile_phones_in_schools",
+        "modifiers": {
+          "restricted_use": 0.5,
+          "teacher_discretion": 0,
+          "unrestricted": -0.5,
+          "full_ban": 1
+        }
+      },
+      {
+        "law": "autonomous_weapons",
+        "modifiers": {
+          "defensive_only": 0,
+          "full_autonomy": 2.5,
+          "human_in_the_loop": 1.5,
+          "ban_autonomous_weapons": -2
+        }
+      },
+      {
+        "law": "nuclear_weapons",
+        "modifiers": {
+          "maintain_deterrent": 0.5,
+          "no_first_use": 0,
+          "expand_arsenal": 2,
+          "unilateral_disarmament": -1.5
+        }
+      },
+      {
+        "law": "arms_exports",
+        "modifiers": {
+          "licensed_exports": 0.5,
+          "allies_only": 0,
+          "unrestricted_exports": 1,
+          "export_ban": -1
+        }
+      },
+      {
+        "law": "military_service",
+        "modifiers": {
+          "volunteer_professional_army": 0.5,
+          "pacifist_disarmament": -2,
+          "national_service_short_term_for_young_people": -0.5,
+          "extensive_conscription_long_term_for_young_people": -1,
+          "total_war_footing": -1.5
+        }
+      },
+      {
+        "law": "nuclear_power",
+        "modifiers": {
+          "maintain_nuclear": 0,
+          "nuclear_expansion": 3.5,
+          "phase_out_nuclear": -2,
+          "immediate_shutdown": -3.5
+        }
+      },
+      {
+        "law": "renewable_energy",
+        "modifiers": {
+          "balanced_energy_mix": 0.5,
+          "ban_all_energy_regulation": -0.5,
+          "fossil_fuel_focus": -1,
+          "renewables_only": 1.5,
+          "mandatory_nuclear": 2.5,
+          "ban_all_energy_production": -4
+        }
+      },
+      {
+        "law": "carbon_pricing",
+        "modifiers": {
+          "low_price_heavy_industry": 0,
+          "economy_wide_moderate": 0.5,
+          "high_price_citizen_dividend": 0.5,
+          "no_carbon_price": -1,
+          "high_price_border_adjustment": 1
+        }
+      },
+      {
+        "law": "pollution_control",
+        "modifiers": {
+          "basic_limits": 0,
+          "strict_limits_inspected": 0.5,
+          "criminal_liability_for_executives": 0,
+          "industry_self_regulation": -1,
+          "zero_discharge": -0.5
+        }
+      },
+      {
+        "law": "fossil_fuel_extraction",
+        "modifiers": {
+          "maximise_extraction": 0,
+          "licensed_extraction": 0,
+          "wind_down": 0.5,
+          "ban_new_extraction": -0.5,
+          "immediate_ban": -1
+        }
+      },
+      {
+        "law": "foreign_investment",
+        "modifiers": {
+          "strategic_veto": 0,
+          "open_door": 2,
+          "notify_only": 1.5,
+          "security_screening": 1,
+          "domestic_majority": -1.5,
+          "ban_foreign_investment": -3
+        }
+      },
+      {
+        "law": "antitrust_policy",
+        "modifiers": {
+          "aggressive_breakup": 0.5,
+          "merger_friendly": 0,
+          "active_enforcement": 1.5,
+          "laissez_faire": -1.5
+        }
+      },
+      {
+        "law": "nationalisation",
+        "modifiers": {
+          "partial_public_ownership": 0,
+          "privatise_and_deregulate": 0.5,
+          "full_privatisation": 0,
+          "full_nationalisation": -1.5,
+          "regulated_private": 1
+        }
+      },
+      {
+        "law": "banking_regulation",
+        "modifiers": {
+          "deregulated_finance": 0.5,
+          "tight_controls": -1.5,
+          "strong_oversight": 0,
+          "light_touch": 1
+        }
+      },
+      {
+        "law": "bankruptcy_law",
+        "modifiers": {
+          "standard_insolvency": 0,
+          "debts_never_expire": -1.5,
+          "strict_enforcement": -1,
+          "fresh_start": 1,
+          "rapid_discharge": 1.5
+        }
+      },
+      {
+        "law": "patents_and_generics",
+        "modifiers": {
+          "standard_patents": 0.5,
+          "accelerated_generics": -0.5,
+          "extended_exclusivity": 1.5,
+          "long_patent_term": 1,
+          "compulsory_licensing": -1,
+          "patents_abolished": -1.5
+        }
+      },
+      {
+        "law": "drug_approval",
+        "modifiers": {
+          "standard_phased_approval": 0,
+          "approval_by_notification": 0.5,
+          "trials_prohibited": -1,
+          "strict_precautionary": -0.5,
+          "fast_track": 1,
+          "national_trials_hub": 1.5
+        }
+      },
+      {
+        "law": "immigration_quota",
+        "modifiers": {
+          "limited_immigration": 0,
+          "closed_borders": -4,
+          "strict_immigration": -2,
+          "open_immigration": 2.5,
+          "abolish_borders": 2
+        }
+      },
+      {
+        "law": "citizenship_policy",
+        "modifiers": {
+          "instant_citizenship": 0.5,
+          "no_citizenship": -2.5,
+          "strict_citizenship": -1,
+          "standard_citizenship": 1,
+          "open_citizenship": 1.5
+        }
+      },
+      {
+        "law": "integration_requirements",
+        "modifiers": {
+          "standard_requirements": 0,
+          "no_requirements": 0.5,
+          "strict_assimilation": -1.5,
+          "light_requirements": 1
+        }
+      },
+      {
+        "law": "media_censorship",
+        "modifiers": {
+          "regulated_media": 0,
+          "total_information_control": -3,
+          "strict_censorship": -1.5,
+          "free_press": 1.5
+        }
+      },
+      {
+        "law": "press_regulation",
+        "modifiers": {
+          "recognised_self_regulation": 0,
+          "voluntary_self_regulation": 0.5,
+          "no_regulation": 0.5,
+          "statutory_regulator": -1
+        }
+      },
+      {
+        "law": "freedom_of_information",
+        "modifiers": {
+          "foi_with_exemptions": 0.5,
+          "secret_by_default": -1.5,
+          "ministers_decide": -0.5,
+          "open_by_default": 1,
+          "publish_everything": 0.5
+        }
+      },
+      {
+        "law": "anti_corruption_body",
+        "modifiers": {
+          "minister_controlled_commission": -0.5,
+          "ordinary_police_handle_it": -1.5,
+          "independent_commission": 0.5,
+          "independent_with_prosecutors": 1.5,
+          "unexplained_wealth_tribunal": 1
+        }
+      },
+      {
+        "law": "whistleblower_protection",
+        "modifiers": {
+          "employment_protection": 0.5,
+          "public_interest_override": 0.5,
+          "criminalised_disclosure": -1.5,
+          "strong_legal_protection": 1,
+          "no_protection": -0.5
+        }
+      },
+      {
+        "law": "blasphemy_law",
+        "modifiers": {
+          "no_blasphemy_law": 0.5,
+          "strict_blasphemy_law": -1.5,
+          "limited_protection": -0.5,
+          "explicit_right_to_criticise": 1
+        }
+      },
+      {
+        "law": "surveillance_policy",
+        "modifiers": {
+          "targeted_surveillance": 0.5,
+          "total_surveillance": -1.5,
+          "mass_surveillance": -0.5,
+          "strict_privacy": 1
+        }
+      },
+      {
+        "law": "working_hours",
+        "modifiers": {
+          "standard_48_hours": 0,
+          "reduced_40_hours": 0.5,
+          "reduced_35_hours": 0.5,
+          "no_limit": -1,
+          "four_day_week": -0.5
+        }
+      },
+      {
+        "law": "right_to_disconnect",
+        "modifiers": {
+          "contract_only": 0,
+          "code_of_practice": 0,
+          "statutory_right": 0.5,
+          "strict_penalties": 0.5,
+          "always_on": -0.5
+        }
+      },
+      {
+        "law": "annual_leave",
+        "modifiers": {
+          "generous_leave": 0.5,
+          "standard_leave": 0.5,
+          "minimal_leave": 0,
+          "no_statutory_leave": -0.5
+        }
+      },
+      {
+        "law": "family_leave_policy",
+        "modifiers": {
+          "maternity_leave_only": 0,
+          "mandatory_maternity_only": 0,
+          "shared_leave": 0.5,
+          "mandatory_year_both_parents": 0,
+          "childbearing_mandatory": -1,
+          "no_leave": -0.5
+        }
+      },
+      {
+        "law": "equal_pay",
+        "modifiers": {
+          "equal_pay_claims": 0,
+          "pay_gap_reporting": 0.5,
+          "mandatory_transparency": 0.5,
+          "sex_based_pay": -1,
+          "no_pay_requirement": -0.5,
+          "state_pay_bands": -0.5
+        }
+      },
+      {
+        "law": "vaccination_policy",
+        "modifiers": {
+          "mandatory_with_exemptions": 0.5,
+          "mandatory_no_exemptions": 1,
+          "recommended_schedule": 0,
+          "fully_voluntary": -0.5,
+          "vaccination_banned": -1.5
+        }
+      },
+      {
+        "law": "ai_in_workplace",
+        "modifiers": {
+          "ban_displacing_automation": -3,
+          "strong_transition_rights": 1.5,
+          "market_led": 2,
+          "incentivise_automation": 3.5
+        }
+      },
+      {
+        "law": "public_procurement",
+        "modifiers": {
+          "social_value_weighting": 0.5,
+          "domestic_preference": 0,
+          "mandatory_social_criteria": 0.5,
+          "lowest_bid_only": -0.5,
+          "competitive_tendering": 1
+        }
+      }
+    ]
+  }
+}
